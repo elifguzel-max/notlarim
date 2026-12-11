@@ -413,17 +413,3 @@ Dosya: [src/otonom_karar/otonom_karar/karar_node.py](file:///home/elif/Desktop/h
 3. `ros2 topic echo /karar` (çıkan `data: devam`, `data: yavasla`, `data: fren` kararlarını canlı gösterir).
 
 ---
-
-## 7. Git ve GitHub İş Akışı (Depo Hazırlama ve Yükleme)
-
-Projeyi ayrı bir GitHub reposu olarak paylaşmak için `hafta4_ros2` klasörünü düzenledik:
-
-- **[.gitignore](file:///home/elif/Desktop/hafta4_ros2/.gitignore):** `build/`, `install/`, `log/`, `__pycache__/`, `*.py[cod]` gibi derleme ve önbellek dosyalarının Git tarafından takip edilmesini engeller.
-- **[README.md](file:///home/elif/Desktop/hafta4_ros2/README.md):** GitHub depo ana sayfasında görünen özet ve çalıştırma rehberi.
-- **`sudo apt update && sudo apt install -y git`:** Ubuntu üzerine Git sürüm kontrol aracını kurar.
-- **`git init` ve `git checkout -b main`:** Klasörü bir Git deposuna dönüştürür ve ana dalı `main` olarak açar.
-- **`git remote add origin <repo_url>`:** Yerel klasörü GitHub'daki uzak repoyla (`origin`) ilişkilendirir.
-- **`git config --global user.name` / `user.email`:** Yapılan commit'lerin kime ait olduğunu kaydeder.
-- **`git add .`:** `.gitignore` dışındaki tüm değişiklikleri bir sonraki commit için hazırlar (stage).
-- **`git commit -m "..."`:** Hazırlanan dosyaların anlık görüntüsünü açıklama mesajıyla yerel geçmişe kaydeder.
-- **`git push -u origin main`:** Yerel `main` dalındaki commit'leri GitHub üzerindeki uzak repoya yükler (kimlik doğrulama için şifre yerine GitHub Personal Access Token kullanılır).
